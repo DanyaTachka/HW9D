@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Анкета відвідувача ресторану</title>
+  <style>
+  </style>
+</head>
+<body>
+  <form>
+    <h2>Анкета посещения ресторана</h2>
+
+    <fieldset>
+      <legend>Контактная информация</legend>
+      <label>Имя
+        <input type="text" name="name" required>
+      </label>
+      <label>Телефон
+        <input type="tel" name="phone" placeholder="У форматі 000-000-00-00">
+      </label>
+      <label>Email
+        <input type="email" name="email">
+      </label>
+      <label>Дата посещения
+        <input type="date" name="date">
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Персональная информация</legend>
+      <label>возраст
+        <input type="number" name="age" min="1">
+      </label>
+      <label>любимая кухня
+        <input type="text" name="cuisine">
+      </label>
+      <label>какие блюда вы хотели бы увидеть в меню
+        <textarea name="dishes"></textarea>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Оцінка нашого закладу</legend>
+      <div class="checkbox-group">
+        <label>Чому ви обрали наш заклад?</label>
+        <label><input type="checkbox" name="reason" value="робота"> Рядом с местом работы</label>
+        <label><input type="checkbox" name="reason" value="реклама"> Увидел рекламу</label>
+        <label><input type="checkbox" name="reason" value="друзі"> Посаветовали друзья</label>
+        <label><input type="checkbox" name="reason" value="ціна-якість"> Лучшое сотношение цена/качество</label>
+      </div>
+
+      <div class="radio-group">
+        <label>Будете ли вы рекомендовать наше заведение своим знакомым?</label>
+        <label><input type="radio" name="recommend" value="так"> Да</label>
+        <label><input type="radio" name="recommend" value="ні"> Нет</label>
+      </div>
+    </fieldset>
+
+    <button type="submit">Отправить</button>
+  </form>
+</body>
+</html>
